@@ -32,7 +32,7 @@ O preenchimento entrega cinco números sobre a sua organização. Os quatro prim
 | **Esforço por processo** | Horas medianas consumidas, somadas entre perfis e ponderadas pelos pesos de complexidade. Série própria de eficiência, lida ao lado do custo | Sem referência federal publicada |
 
 !!! warning "Atenção · os dados pré-carregados são fictícios"
-    **Atenção:** As planilhas vêm preenchidas com um exemplo numérico completo de um órgão hipotético, o Instituto Alfa, que vai das respostas individuais do questionário até o custo final e pode ser percorrido aba a aba. Nenhum desses números é dado real. As faixas coral nas abas de entrada e a célula de status na aba Resultado avisam isso e só mudam para a leitura oficial quando o nome da sua unidade substitui o do Instituto Alfa na aba Inputs.
+    As planilhas vêm preenchidas com um exemplo numérico completo de um órgão hipotético, o Instituto Alfa, que vai das respostas individuais do questionário até o custo final e pode ser percorrido aba a aba. Nenhum desses números é dado real. As faixas coral nas abas de entrada e a célula de status na aba Resultado avisam isso e só mudam para a leitura oficial quando o nome da sua unidade substitui o do Instituto Alfa na aba Inputs.
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
