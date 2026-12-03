@@ -41,7 +41,7 @@ Você pode navegar pelas seções específicas do guia ou acessar a versão comp
     * [Anexo III. Regras de apuração da folha de pagamento](14-anexo-iii-regras-apuracao-folha.md)
     * [Anexo IV. Questionário do pregão eletrônico](15-anexo-iv-questionario-pregao.md)
     * [Anexo V. Questionário da dispensa de licitação em razão do valor](16-anexo-v-questionario-dispensa.md)
-    * [Anexo VI. Exemplos de atividades do ciclo do plano de contratações anual](17-anexo-vi-exemplos-atividades-pca.md)
+    * [Anexo VI. Exemplos de atividades do ciclo do plano de contratações anual](17-anexo-vi-ciclo-do-pca.md)
     * [Glossário](18-glossario.md)
     * [Referências](19-referencias.md)
 
