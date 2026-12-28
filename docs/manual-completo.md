@@ -9,13 +9,13 @@
  </button>
 </div>
 
+<p style="font-weight: bold; color: #0056b3; margin-top: -5px; margin-bottom: 20px;">SECRETARIA DE GESTÃO E INOVAÇÃO/MGI • CONTROLADORIA-GERAL DA UNIÃO (1ª EDIÇÃO • BRASÍLIA, SETEMBRO DE 2026)</p>
+
 # QUANTO CUSTA CONTRATAR?
 
 **Guia para mensurar o custo do processo de contratação na sua organização**
 
 Este guia apresenta, em linguagem objetiva e passo a passo, a metodologia TDABC (*Time-Driven Activity-Based Costing*) aplicada pela Controladoria-Geral da União (CGU) para calcular quanto a sua organização gasta — em trabalho de servidores e em estrutura administrativa — para conduzir processos de pregão eletrônico, dispensa de licitação em razão do valor e o ciclo do Plano de Contratações Anual (PCA).
-
----
 
 !!! tip "Planilhas do kit"
     **Dica:** Faça o download das planilhas de cálculo para acompanhar o passo a passo:
@@ -23,6 +23,7 @@ Este guia apresenta, em linguagem objetiva e passo a passo, a metodologia TDABC 
     * [Planilha de Custo — Pregão Eletrônico (.xlsx)](planilhas/2-planilha-de-custo-pregao-final.xlsx)
     * [Planilha de Custo — Dispensa de Licitação em Razão do Valor (.xlsx)](planilhas/3-planilha-de-custo-dispensa-final.xlsx)
 
+---
 
 # Introdução
 
@@ -34,13 +35,13 @@ O método empregado é o custeio baseado em atividades e tempo, conhecido pela s
 
 O texto percorre o caminho completo em passos numerados. Cada passo indica o dado a coletar, a fonte de onde extraí-lo, o cálculo a executar e o resultado esperado. Ao final da replicação, a unidade terá o custo do processo em três cenários de complexidade, saberá quais etapas concentram o maior consumo de recursos e poderá comparar o custo administrativo com o valor efetivamente contratado.
 
-Duas planilhas acompanham este documento. Os kits de replicação “2. Planilha de Custo - Pregão.xlsx” e “3. Planilha de Custo - Dispensa.xlsx” trazem todas as fórmulas montadas e dados de exemplo que devem ser substituídos pelos dados da própria unidade. Os dois instrumentos de coleta constam dos Anexos IV e V, prontos para impressão e envio.
+Duas planilhas acompanham este documento. Os kits de replicação [“2. Planilha de Custo - Pregão.xlsx”](planilhas/2-planilha-de-custo-pregao-final.xlsx) e [“3. Planilha de Custo - Dispensa.xlsx”](planilhas/3-planilha-de-custo-dispensa-final.xlsx) trazem todas as fórmulas montadas e dados de exemplo que devem ser substituídos pelos dados da própria unidade. Os dois instrumentos de coleta constam dos Anexos IV e V, prontos para impressão e envio.
 
 <br>
 
 # 1. Como usar este guia
 
-O guia acompanha duas planilhas: “2. Planilha de Custo - Pregão.xlsx”, para o pregão eletrônico, e “3. Planilha de Custo - Dispensa.xlsx”, para a dispensa de licitação em razão do valor. Cada planilha traz os parâmetros, o lançamento dos tempos e o cálculo completo do custo, aba por aba.
+O guia acompanha duas planilhas: [“2. Planilha de Custo - Pregão.xlsx”](planilhas/2-planilha-de-custo-pregao-final.xlsx), para o pregão eletrônico, e [“3. Planilha de Custo - Dispensa.xlsx”](planilhas/3-planilha-de-custo-dispensa-final.xlsx), para a dispensa de licitação em razão do valor. Cada planilha traz os parâmetros, o lançamento dos tempos e o cálculo completo do custo, aba por aba.
 
 As planilhas não apuram medianas: a depuração das respostas e o cálculo do valor mediano são feitos em papel de trabalho próprio, como se faz em qualquer trabalho de auditoria, e o que entra na planilha é o tempo já depurado.
 
@@ -511,48 +512,71 @@ Cinco insumos alimentam o modelo TDABC. Todos são rotineiros e nenhum exige sis
 
 # 5. Trilha do pregão: passo a passo na planilha
 
-<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 18px 16px; margin: 20px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 10px; text-align: center; margin-bottom: 12px;">
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">1</div>
-      <div style="font-size: 12.5px; color: #334155;">Inputs</div>
+<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 20px 18px; margin: 20px 0; box-sizing: border-box; max-width: 100%;">
+
+  <!-- Trilha contínua dos 9 passos (quebra automaticamente em telas estreitas) -->
+  <div style="display: flex; align-items: flex-start; justify-content: center; flex-wrap: wrap; column-gap: 6px; row-gap: 18px; margin-bottom: 16px;">
+
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">1</div>
+      <div style="font-size: 13px; color: #164e87;">Inputs</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">2</div>
-      <div style="font-size: 12.5px; color: #334155;">Custos</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">2</div>
+      <div style="font-size: 13px; color: #164e87;">Custos</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">3</div>
-      <div style="font-size: 12.5px; color: #334155;">Pools</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">3</div>
+      <div style="font-size: 13px; color: #164e87;">Pools</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">4</div>
-      <div style="font-size: 12.5px; color: #334155;">CCR</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">4</div>
+      <div style="font-size: 13px; color: #164e87;">CCR</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">5</div>
-      <div style="font-size: 12.5px; color: #334155;">Questionário</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 82px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">5</div>
+      <div style="font-size: 13px; color: #164e87;">Questionário</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">6</div>
-      <div style="font-size: 12.5px; color: #334155;">Limpeza</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">6</div>
+      <div style="font-size: 13px; color: #164e87;">Limpeza</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">7</div>
-      <div style="font-size: 12.5px; color: #334155;">Medianas</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 72px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">7</div>
+      <div style="font-size: 13px; color: #164e87;">Medianas</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">8</div>
-      <div style="font-size: 12.5px; color: #334155;">Tempos</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">8</div>
+      <div style="font-size: 13px; color: #164e87;">Tempos</div>
     </div>
-    <div>
-      <div style="width: 36px; height: 36px; border-radius: 50%; background-color: #15803d; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 6px;">9</div>
-      <div style="font-size: 12.5px; font-weight: bold; color: #166534;">Resultado</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
+
+    <div style="text-align: center; width: 72px; flex-shrink: 0;">
+      <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #15803d; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">9</div>
+      <div style="font-size: 13px; color: #15803d; font-weight: bold;">Resultado</div>
     </div>
+
   </div>
-  <div style="text-align: center; font-size: 12.5px; color: #475569; border-top: 1px solid #e2e8f0; padding-top: 8px;">
+
+  <!-- Rodapé -->
+  <div style="border-top: 1px solid #e2e8f0; padding-top: 12px; text-align: center; font-size: 13.5px; color: #334155;">
     A trilha completa · os nove passos valem igualmente para a dispensa, com o seu próprio questionário
   </div>
+
 </div>
 
 !!! tip "Planilha de apoio"
@@ -780,8 +804,8 @@ Quem acompanha só o valor monetário conclui que a simplificação fracassou qu
 
 1. Ratear a estrutura pelo número de processos, em vez de pela capacidade. Além de inflar o custo, o rateio por processo o torna instável sem que nada tenha mudado na organização.
 
-!!! note "Exemplo trabalhado · o tamanho do erro"
-    O Instituto Alfa tem R$ 42 milhões de GND 3 elegível e realizou 800 pregões no ano. Pelo rateio errado, cada processo carregaria 42.000.000 ÷ 800 = R$ 52.500 de estrutura. Pelo rateio correto, um pregão que consome 175,1 horas de trabalho carrega 175,1 × 19,16 = R$ 3.355. A diferença passa de quinze vezes. Pior: se no ano seguinte o Instituto fizer 600 processos em vez de 800, o número errado salta para R$ 70.000 sem que um único metro quadrado ou contrato tenha mudado.
+    !!! note "Exemplo trabalhado · o tamanho do erro"
+        O Instituto Alfa tem R$ 42 milhões de GND 3 elegível e realizou 800 pregões no ano. Pelo rateio errado, cada processo carregaria 42.000.000 ÷ 800 = R$ 52.500 de estrutura. Pelo rateio correto, um pregão que consome 175,1 horas de trabalho carrega 175,1 × 19,16 = R$ 3.355. A diferença passa de quinze vezes. Pior: se no ano seguinte o Instituto fizer 600 processos em vez de 800, o número errado salta para R$ 70.000 sem que um único metro quadrado ou contrato tenha mudado.
 
 2. Usar média em vez de mediana nos tempos. Uma única resposta de 300 horas mais que dobra a média de uma etapa e contamina o custo estimado do processo inteiro.
 
@@ -1050,269 +1074,687 @@ As descrições abaixo são exemplificativas e servem para situar a sua resposta
 
 ## A · Planejamento da contratação
 
-**01 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Documento de Formalização da Demanda (DFD), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>01 ·</strong> Quantas horas totais de trabalho são efetivamente gastas na <strong>elaboração do Documento de Formalização da Demanda (DFD)</strong>, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 12, inciso VII, da Lei nº 14.133/2021; Art. 8º do Decreto nº 10.947/2022; Inciso I do art. 10 da IN SGD nº 94/2022 (Contratação de TIC); Art. 21, inciso I, da IN SEGES nº 05/2017
-
----
-
-**02 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da portaria de designação do integrante técnico e requisitante (ou equipe de planejamento da contratação), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 7º da Lei nº 14.133/2021; Art. 21, inciso III, da IN SEGES nº 05/2017; Art. 9º, inciso I, da IN SGD nº 94/2022 (Contratação de TIC)
-
----
-
-**03 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Estudo Técnico Preliminar (ETP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* §1º do art. 18 da Lei nº 14.133/2021; Art. 8º da IN Seges nº 58/2022 e art. 11 da IN SGD nº 94/2022; Art. 24, da IN SEGES nº 05/2017
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 12, inciso VII, da Lei nº 14.133/2021; Art. 8º do Decreto nº 10.947/2022; Inciso I do art. 10 da IN SGD nº 94/2022 (Contratação de TIC); Art. 21, inciso I, da IN SEGES nº 05/2017</p>
 
 ---
 
-**04 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da Intenção de Registro de Preços (IRP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade? [somente para processos com IRP]**
+<p><strong>02 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da portaria de designação do integrante técnico e requisitante (ou equipe de planejamento da contratação), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 86 da Lei nº 14.133/2021; Arts. 7º, inciso I, e 9º do Decreto nº 11.462/2023;
-
----
-
-**05 · Quantas horas totais de trabalho são efetivamente gastas na validação do registro de interesse na Intenção de Registro de Preços (IRP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade? [somente para processos com IRP]**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 86 da Lei nº 14.133/2021; Art. 7º, inciso II, do Decreto nº 11.462/2023.
-
----
-
-**06 · Quantas horas totais de trabalho são efetivamente gastas na consolidação das demandas registradas ou aprovadas na Intenção de Registro de Preços (IRP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade? [somente para processos com IRP]**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 7º, inciso III do Decreto nº 11.462/2023
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 7º da Lei nº 14.133/2021; Art. 21, inciso III, da IN SEGES nº 05/2017; Art. 9º, inciso I, da IN SGD nº 94/2022 (Contratação de TIC)</p>
 
 ---
 
-**07 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Termo de Referência (TR) ou do Projeto Básico (PB), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>03 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Estudo Técnico Preliminar (ETP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 6º, inciso XXIII, e art. 18, II, da Lei nº 14.133/2021; art. 8º da IN Seges nº 81/2022 e art. 12 da IN SGD nº 94/2022; Arts. 28 a 30 da IN SEGES nº 05/2017
-
----
-
-**08 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Mapa de Riscos do processo, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 18, X, da Lei nº 14.133/2021; inciso II do art. 16 da Portaria Seges nº 8.678/2021; §1º do art. 38 da IN SGD nº 94/2022; Arts. 25 e 26 da IN SEGES nº 05/2017 e Instrumento de Padronização dos Documentos da Contratação
-
----
-
-**09 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da estimativa de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 18, IV e 23 da Lei nº 14.133/2021; art. 20, da IN SGD nº 94/2022 e IN Seges nº 65/2021; Item 2.9 do Anexo V da IN SEGES nº 05/2017
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: §1º do art. 18 da Lei nº 14.133/2021; Art. 8º da IN Seges nº 58/2022 e art. 11 da IN SGD nº 94/2022; Art. 24, da IN SEGES nº 05/2017</p>
 
 ---
 
-**10 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da previsão de recursos orçamentários, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>04 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da Intenção de Registro de Preços (IRP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade? [somente para processos com IRP]</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 18 e art. 150 da Lei nº 14.133/2021 e art. 21 da IN SGD nº 94/2022; Item 2.10 do Anexo V da IN SEGES nº 05/2017; Art. 11 da IN SEGES nº 73/2022
-
----
-
-**11 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da minuta de edital, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 18, V e VI (se houver), e art. 25 da Lei nº 14.133/2021; Art. 2º, inciso II, do Decreto nº 11.462/2023
-
----
-
-**12 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da minuta de Ata de Registro de Preços (ARP) e da minuta de Contrato (quando houver), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 18, VI da Lei nº 14.133/2021; Art. 2º, inciso II do Decreto nº 11.462/2023
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 86 da Lei nº 14.133/2021; Arts. 7º, inciso I, e 9º do Decreto nº 11.462/2023;</p>
 
 ---
 
-**13 · Quantas horas totais de trabalho são efetivamente gastas na realização da análise jurídica, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>05 · Quantas horas totais de trabalho são efetivamente gastas na validação do registro de interesse na Intenção de Registro de Preços (IRP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade? [somente para processos com IRP]</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Arts. 7º, § 3º, 53 e 169, inciso II, da Lei nº 14.133/2021
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 86 da Lei nº 14.133/2021; Art. 7º, inciso II, do Decreto nº 11.462/2023.</p>
 
 ---
 
-**14 · Quantas horas totais de trabalho são efetivamente gastas na realização dos ajustes após o parecer jurídico, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>06 · Quantas horas totais de trabalho são efetivamente gastas na consolidação das demandas registradas ou aprovadas na Intenção de Registro de Preços (IRP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade? [somente para processos com IRP]</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 18, V e VI (se houver), da Lei nº 14.133/2021
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 7º, inciso III do Decreto nº 11.462/2023</p>
+
+---
+
+<p><strong>07 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Termo de Referência (TR) ou do Projeto Básico (PB), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 6º, inciso XXIII, e art. 18, II, da Lei nº 14.133/2021; art. 8º da IN Seges nº 81/2022 e art. 12 da IN SGD nº 94/2022; Arts. 28 a 30 da IN SEGES nº 05/2017</p>
+
+---
+
+<p><strong>08 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Mapa de Riscos do processo, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 18, X, da Lei nº 14.133/2021; inciso II do art. 16 da Portaria Seges nº 8.678/2021; §1º do art. 38 da IN SGD nº 94/2022; Arts. 25 e 26 da IN SEGES nº 05/2017 e Instrumento de Padronização dos Documentos da Contratação</p>
+
+---
+
+<p><strong>09 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da estimativa de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 18, IV e 23 da Lei nº 14.133/2021; art. 20, da IN SGD nº 94/2022 e IN Seges nº 65/2021; Item 2.9 do Anexo V da IN SEGES nº 05/2017</p>
+
+---
+
+<p><strong>10 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da previsão de recursos orçamentários, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 18 e art. 150 da Lei nº 14.133/2021 e art. 21 da IN SGD nº 94/2022; Item 2.10 do Anexo V da IN SEGES nº 05/2017; Art. 11 da IN SEGES nº 73/2022</p>
+
+---
+
+<p><strong>11 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da minuta de edital, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 18, V e VI (se houver), e art. 25 da Lei nº 14.133/2021; Art. 2º, inciso II, do Decreto nº 11.462/2023</p>
+
+---
+
+<p><strong>12 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da minuta de Ata de Registro de Preços (ARP) e da minuta de Contrato (quando houver), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 18, VI da Lei nº 14.133/2021; Art. 2º, inciso II do Decreto nº 11.462/2023</p>
+
+---
+
+<p><strong>13 · Quantas horas totais de trabalho são efetivamente gastas na realização da análise jurídica, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Arts. 7º, § 3º, 53 e 169, inciso II, da Lei nº 14.133/2021</p>
+
+---
+
+<p><strong>14 · Quantas horas totais de trabalho são efetivamente gastas na realização dos ajustes após o parecer jurídico, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 18, V e VI (se houver), da Lei nº 14.133/2021</p>
 
 ---
 
 ## B · Seleção do fornecedor
 
-**15 · Quantas horas totais de trabalho são efetivamente gastas na realização da publicação ou divulgação do edital e de seus anexos, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>15 · Quantas horas totais de trabalho são efetivamente gastas na realização da publicação ou divulgação do edital e de seus anexos, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Arts. 17, inciso II; 25, §3º; 53, § 3º; 54 e 94 da Lei nº 14.133/2021; Art. 8º, inciso II, da IN SEGES nº 73/2022
-
----
-
-**16 · Quantas horas totais de trabalho são efetivamente gastas na análise de impugnações e pedidos de esclarecimento, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 164 e art. 8º, §5º da Lei nº 14.133/2021; Decreto 11.246/2022, art. 14, III, “a”; Art. 16, § 1º, da IN SEGES 73/2022
-
----
-
-**17 · Quantas horas totais de trabalho são efetivamente gastas na análise das condições de participação dos licitantes, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 14 e art. 8º, §5º da Lei nº 14.133/2021; Item 10.1, Anexo VII-A, da IN SEGES nº 05/2017 (incorporado nos modelos da AGU/SEGES)
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Arts. 17, inciso II; 25, §3º; 53, § 3º; 54 e 94 da Lei nº 14.133/2021; Art. 8º, inciso II, da IN SEGES nº 73/2022</p>
 
 ---
 
-**18 · Quantas horas totais de trabalho são efetivamente gastas na análise das propostas de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>16 · Quantas horas totais de trabalho são efetivamente gastas na análise de impugnações e pedidos de esclarecimento, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 59 e art. 8º, §5º da Lei nº 14.133/2021 e Decreto 11.246/2022, art. 14, III, “b”, e § 1º; Item 7.2, Anexo VII-A, da IN SEGES nº 05/2017 (incorporado nos modelos da AGU/SEGES)
-
----
-
-**19 · Quantas horas totais de trabalho são efetivamente gastas na análise dos documentos de habilitação, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Arts. 62 a 70 e art. 8º, §5º da Lei nº 14.133/2021 e Decreto 11.246/2022, art. 14, III, “c”
-
----
-
-**20 · Quantas horas totais de trabalho são efetivamente gastas na análise dos recursos, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
-
-*Fundamentação:* Art. 165, I e art. 8º, §5º da Lei nº 14.133/2021
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 164 e art. 8º, §5º da Lei nº 14.133/2021; Decreto 11.246/2022, art. 14, III, “a”; Art. 16, § 1º, da IN SEGES 73/2022</p>
 
 ---
 
-**21 · Quantas horas totais de trabalho são efetivamente gastas na adjudicação e homologação do certame, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>17 · Quantas horas totais de trabalho são efetivamente gastas na análise das condições de participação dos licitantes, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Inciso IV do art. 71 da Lei nº 14.133/2021 e Decreto 11.246/2022, art. 14, III, “i”
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 14 e art. 8º, §5º da Lei nº 14.133/2021; Item 10.1, Anexo VII-A, da IN SEGES nº 05/2017 (incorporado nos modelos da AGU/SEGES)</p>
 
 ---
 
-**22 · Quantas horas totais de trabalho são efetivamente gastas na publicação do contrato, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>18 · Quantas horas totais de trabalho são efetivamente gastas na análise das propostas de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 94 e inciso V, §2º do art. 174 da Lei nº 14.133/2021
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 59 e art. 8º, §5º da Lei nº 14.133/2021 e Decreto 11.246/2022, art. 14, III, “b”, e § 1º; Item 7.2, Anexo VII-A, da IN SEGES nº 05/2017 (incorporado nos modelos da AGU/SEGES)</p>
+
+---
+
+<p><strong>19 · Quantas horas totais de trabalho são efetivamente gastas na análise dos documentos de habilitação, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Arts. 62 a 70 e art. 8º, §5º da Lei nº 14.133/2021 e Decreto 11.246/2022, art. 14, III, “c”</p>
+
+---
+
+<p><strong>20 · Quantas horas totais de trabalho são efetivamente gastas na análise dos recursos, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 165, I e art. 8º, §5º da Lei nº 14.133/2021</p>
+
+---
+
+<p><strong>21 · Quantas horas totais de trabalho são efetivamente gastas na adjudicação e homologação do certame, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Inciso IV do art. 71 da Lei nº 14.133/2021 e Decreto 11.246/2022, art. 14, III, “i”</p>
+
+---
+
+<p><strong>22 · Quantas horas totais de trabalho são efetivamente gastas na publicação do contrato, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</strong></p>
+
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 94 e inciso V, §2º do art. 174 da Lei nº 14.133/2021</p>
 
 ---
 
