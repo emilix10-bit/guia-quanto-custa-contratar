@@ -48,6 +48,12 @@ Você pode navegar pelas seções específicas do guia ou acessar a versão comp
 * **Página única:**
     * [Todo o material em uma tela](manual-completo.md)
 
+!!! tip "Planilhas do kit"
+    **Dica:** Faça o download das planilhas de cálculo para acompanhar o passo a passo:
+
+    * [Planilha de Custo — Pregão Eletrônico (.xlsx)](planilhas/2-planilha-de-custo-pregao-final.xlsx)
+    * [Planilha de Custo — Dispensa de Licitação em Razão do Valor (.xlsx)](planilhas/3-planilha-de-custo-dispensa-final.xlsx)
+
 <div style="text-align: right; margin: 20px 0;">
  <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
  🖨️ Imprimir esta página
