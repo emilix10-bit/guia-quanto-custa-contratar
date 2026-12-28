@@ -11,7 +11,7 @@
 
 # 1. Como usar este guia
 
-O guia acompanha duas planilhas: [“2. Planilha de Custo - Pregão.xlsx”](2-planilha-de-custo-pregao-final.xlsx), para o pregão eletrônico, e [“3. Planilha de Custo - Dispensa.xlsx”](planilhas/3-planilha-de-custo-dispensa-final.xlsx), para a dispensa de licitação em razão do valor. Cada planilha traz os parâmetros, o lançamento dos tempos e o cálculo completo do custo, aba por aba.
+O guia acompanha duas planilhas: [“2. Planilha de Custo - Pregão.xlsx”](planilhas/2-planilha-de-custo-pregao-final.xlsx), para o pregão eletrônico, e [“3. Planilha de Custo - Dispensa.xlsx”](planilhas/3-planilha-de-custo-dispensa-final.xlsx), para a dispensa de licitação em razão do valor. Cada planilha traz os parâmetros, o lançamento dos tempos e o cálculo completo do custo, aba por aba.
 
 As planilhas não apuram medianas: a depuração das respostas e o cálculo do valor mediano são feitos em papel de trabalho próprio, como se faz em qualquer trabalho de auditoria, e o que entra na planilha é o tempo já depurado.
 
