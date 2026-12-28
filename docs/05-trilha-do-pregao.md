@@ -11,64 +11,64 @@
 
 # 5. Trilha do pregão: passo a passo na planilha
 
-<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 20px 18px; margin: 20px 0;">
+<div style="border: 1px solid #cbd5e1; border-radius: 10px; background-color: #ffffff; padding: 20px 18px; margin: 20px 0; box-sizing: border-box; max-width: 100%;">
 
-  <!-- Linha 1: Passos 1 a 6 -->
-  <div style="display: flex; align-items: flex-start; justify-content: center; gap: 6px; flex-wrap: nowrap; margin-bottom: 18px;">
-    <div style="text-align: center; min-width: 72px;">
+  <!-- Trilha contínua dos 9 passos (quebra automaticamente em telas estreitas) -->
+  <div style="display: flex; align-items: flex-start; justify-content: center; flex-wrap: wrap; column-gap: 6px; row-gap: 18px; margin-bottom: 16px;">
+
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">1</div>
       <div style="font-size: 13px; color: #164e87;">Inputs</div>
     </div>
-    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px;">→</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-    <div style="text-align: center; min-width: 72px;">
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">2</div>
       <div style="font-size: 13px; color: #164e87;">Custos</div>
     </div>
-    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px;">→</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-    <div style="text-align: center; min-width: 72px;">
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">3</div>
       <div style="font-size: 13px; color: #164e87;">Pools</div>
     </div>
-    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px;">→</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-    <div style="text-align: center; min-width: 72px;">
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">4</div>
       <div style="font-size: 13px; color: #164e87;">CCR</div>
     </div>
-    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px;">→</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-    <div style="text-align: center; min-width: 78px;">
+    <div style="text-align: center; width: 82px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">5</div>
       <div style="font-size: 13px; color: #164e87;">Questionário</div>
     </div>
-    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px;">→</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-    <div style="text-align: center; min-width: 72px;">
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">6</div>
       <div style="font-size: 13px; color: #164e87;">Limpeza</div>
     </div>
-  </div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-  <!-- Linha 2: Passos 7 a 9 -->
-  <div style="display: flex; align-items: flex-start; justify-content: center; gap: 6px; flex-wrap: nowrap; margin-bottom: 16px;">
-    <div style="text-align: center; min-width: 72px;">
+    <div style="text-align: center; width: 72px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">7</div>
       <div style="font-size: 13px; color: #164e87;">Medianas</div>
     </div>
-    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px;">→</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-    <div style="text-align: center; min-width: 72px;">
+    <div style="text-align: center; width: 68px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #164e87; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">8</div>
       <div style="font-size: 13px; color: #164e87;">Tempos</div>
     </div>
-    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px;">→</div>
+    <div style="color: #64748b; font-size: 18px; font-weight: bold; margin-top: 8px; flex-shrink: 0;">→</div>
 
-    <div style="text-align: center; min-width: 72px;">
+    <div style="text-align: center; width: 72px; flex-shrink: 0;">
       <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #15803d; color: #fff; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px auto;">9</div>
       <div style="font-size: 13px; color: #15803d; font-weight: bold;">Resultado</div>
     </div>
+
   </div>
 
   <!-- Rodapé -->
