@@ -9,183 +9,174 @@
  </button>
 </div>
 
-# Anexo V. Questionário de coleta de tempos — Dispensa de Licitação em Razão do Valor
+# Anexo V. Questionário da dispensa de licitação em razão do valor
 
-Instrumento oficial da CGU para coleta de tempos por atividade na dispensa de licitação em razão do valor (Lei nº 14.133/2021, art. 75, incisos I e II, e rito do art. 72). Pode ser impresso, distribuído em arquivo ou transposto para formulário eletrônico.
+Este instrumento quantifica, de forma padronizada e baseada em evidências, o consumo de horas de trabalho nas atividades essenciais do processo de dispensa de licitação em razão do valor. O rito é mais homogêneo que o do pregão e, por isso, pede um único tempo total por atividade, sem cenários de complexidade.
 
-## Instruções ao respondente
+## Como responder
 
-* **Responda apenas às questões das atividades em que você efetivamente atua** na dispensa em razão do valor.
-* **Informe um único tempo total por atividade**, em horas (não há divisão por cenários de complexidade na dispensa).
-* **Informe apenas as horas que você pessoalmente dedica à atividade**, e não o esforço da equipe inteira.
-* **Como calcular:** estime as horas efetivamente trabalhadas por você, por dia, na atividade, e multiplique pelo número de dias úteis em que você efetivamente atuou nela.
-* **Desconsidere tempos de espera**, tramitação entre setores, análise por outra unidade ou paralisação externa.
-* **Os resultados serão tratados apenas de forma agregada**, sem identificação individual.
+Informe somente as horas de trabalho que você pessoalmente dedicou à atividade, e não o esforço da equipe. Para chegar ao número, estime as horas efetivamente trabalhadas por você, por dia, na atividade e multiplique pelo número de dias úteis em que atuou nela.
+
+Desconsidere períodos de espera, tramitação administrativa, análise por outras unidades, paralisações ou qualquer tempo em que não tenha havido trabalho ativo na atividade informada.
+
+Se você não participa de alguma atividade, deixe os campos em branco: não preencha zero, porque o valor zero é tratado como ausência de resposta. As respostas serão utilizadas apenas de forma agregada, por etapa e perfil, sem identificação individual.
+
+## Identificação do respondente
+
+| Campo | Preenchimento |
+| :--- | :--- |
+| **Unidade organizacional** | Nome completo da unidade avaliada |
+| **Nome do servidor** | Nome completo do respondente |
+| **Cargo ou função** | Cargo ou função ocupada |
+| **Perfil neste questionário** | Área Requisitante · Equipe de Planejamento da Contratação · Setor de Licitações · Setor de Orçamento e Finanças · Assessoria Jurídica · Autoridade Competente |
+| **Data do preenchimento** | dd/mm/aaaa |
+
+## Quem responde quais questões
+
+| Perfil de atuação | Questões a responder |
+| :--- | :--- |
+| **Área Requisitante** | 01 |
+| **Equipe de Planejamento da Contratação** | 02, 03, 04, 05 e 08 |
+| **Setor de Orçamento e Finanças** | 06 |
+| **Assessoria Jurídica** | 07 |
+| **Setor de Licitações** | 09, 10 e 11 |
+| **Autoridade Competente** | 12 |
+
+Quem acumula perfis preenche um questionário para cada papel, identificando o perfil no cabeçalho. Na questão 12 responde apenas a própria Autoridade Competente, por se tratar de ato singular: não inclua o tempo de quem prepara o despacho.
 
 ---
 
-## Quadro de referência das atividades (Q01 a Q12)
+## A · Planejamento da contratação
 
-| Questão | Atividade | Bloco | Perfil de referência |
-| :--- | :--- | :---: | :--- |
-| **Q01** | Documento de Formalização da Demanda (DFD) | OBR | Área Requisitante |
-| **Q02** | Estudo Técnico Preliminar (ETP) | COND | Equipe de Planejamento (EPC) |
-| **Q03** | Termo de Referência (TR) ou Projeto Básico (PB) | OBR | Equipe de Planejamento (EPC) |
-| **Q04** | Mapa de Riscos (Gerenciamento de Riscos) | COND | Equipe de Planejamento (EPC) |
-| **Q05** | Estimativa de Preços (Pesquisa de Preços) | OBR | Equipe de Planejamento (EPC) |
-| **Q06** | Previsão de Recursos Orçamentários | OBR | Setor de Orçamento e Finanças |
-| **Q07** | Análise Jurídica | COND | Assessoria Jurídica *(proxy de 6 h quando externa)* |
-| **Q08** | Ajustes após o Parecer Jurídico | COND | Equipe de Planejamento (EPC) |
-| **Q09** | Condições de Participação (Divulgação e Abertura) | OBR | Setor de Licitações |
-| **Q10** | Propostas de Preços (Julgamento e Negociação) | OBR | Setor de Licitações |
-| **Q11** | Documentos de Habilitação | OBR | Setor de Licitações |
-| **Q12** | Autorização da Autoridade Competente | OBR | Autoridade Competente *(apenas a autoridade responde)* |
+**01 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Documento de Formalização da Demanda (DFD), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
----
-
-## Questões (Q01 a Q12)
-
-### Q01 · Documento de Formalização da Demanda (DFD)
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Área Requisitante
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, I.
-* **Descrição:** Elaboração do Documento de Formalização da Demanda (DFD) com a justificativa da necessidade da contratação direta e encaminhamento para instrução.
-
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, I, da Lei nº 14.133/2021; art. 5º, I, da IN Seges nº 67/2021.
 
 ---
 
-### Q02 · Estudo Técnico Preliminar (ETP)
-* **Bloco:** COND (Condicional — responder apenas se elaborado na unidade)
-* **Perfil de referência:** Equipe de Planejamento da Contratação (EPC)
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, I (“se for o caso”); IN Seges/ME nº 58/2022, art. 14, I.
-* **Descrição:** Levantamento de soluções de mercado, justificativa da escolha e redação do Estudo Técnico Preliminar, quando exigido ou elaborado no rito da dispensa.
+**02 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Estudo Técnico Preliminar (ETP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, I e art. 7º da Lei nº 14.133/2021; art. 5º, I da IN Seges nº 67/2021
 
 ---
 
-### Q03 · Termo de Referência (TR) ou Projeto Básico (PB)
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Equipe de Planejamento da Contratação (EPC)
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, I; IN Seges/ME nº 81/2022.
-* **Descrição:** Especificação do objeto, condições de entrega ou execução, obrigações das partes, critérios de aceitação e pagamento e redação do Termo de Referência ou Projeto Básico.
+**03 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Termo de Referência (TR) ou do Projeto Básico (PB), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, I e art. 7º da Lei nº 14.133/2021; art. 5º, I da IN Seges nº 67/2021
 
 ---
 
-### Q04 · Mapa de Riscos (Gerenciamento de Riscos)
-* **Bloco:** COND (Condicional — responder apenas se elaborado na unidade)
-* **Perfil de referência:** Equipe de Planejamento da Contratação (EPC)
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, I (“se for o caso”).
-* **Descrição:** Identificação, análise e definição de ações preventivas e de contingência para os riscos da contratação direta, quando elaborado pela unidade.
+**04 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Mapa de Riscos do processo, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, I, da Lei nº 14.133/2021; art. 5º, I, da IN Seges nº 67/2021
 
 ---
 
-### Q05 · Estimativa de Preços (Pesquisa de Preços)
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Equipe de Planejamento da Contratação (EPC)
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 23 e art. 72, II; IN Seges/ME nº 65/2021, art. 7º.
-* **Descrição:** Realização da pesquisa de preços, análise crítica das cotações obtidas e demonstração da compatibilidade do valor estimado com os preços praticados no mercado.
+**05 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da estimativa de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, II, art. 7º e art. 23 da Lei nº 14.133/2021; art. 5º, II da IN Seges nº 67/2021
 
 ---
 
-### Q06 · Previsão de Recursos Orçamentários
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Setor de Orçamento e Finanças
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, IV; Lei Complementar nº 101/2000, art. 16.
-* **Descrição:** Verificação da existência de saldo orçamentário e emissão da demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido.
+**06 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da previsão de recursos orçamentários, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, IV, da Lei nº 14.133/2021; art. 5º, IV, da IN Seges nº 67/2021
 
 ---
 
-### Q07 · Análise Jurídica
-* **Bloco:** COND (Condicional — proxy federal de 6 h quando externa e não medida)
-* **Perfil de referência:** Assessoria Jurídica
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 53, § 5º e art. 72, III (“se for o caso”); Orientação Normativa AGU nº 69/2021.
-* **Descrição:** Exame prévio de legalidade do processo de contratação direta e emissão de parecer jurídico, nos casos não abrangidos por dispensa normativa de manifestação jurídica.
+**07 · Quantas horas totais de trabalho são efetivamente gastas na realização da análise jurídica, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, III, da Lei nº 14.133/2021; art. 5º, III, da IN Seges nº 67/2021
 
 ---
 
-### Q08 · Ajustes após o Parecer Jurídico
-* **Bloco:** COND (Condicional — responder apenas quando há análise jurídica)
-* **Perfil de referência:** Equipe de Planejamento da Contratação (EPC)
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 53, § 1º e art. 72, III.
-* **Descrição:** Atendimento às recomendações e condicionantes do parecer jurídico, revisão do Termo de Referência ou minuta contratual e juntada das justificativas pertinentes.
+**08 · Quantas horas totais de trabalho são efetivamente gastas na realização dos ajustes após o parecer jurídico, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72 e art. 7º da Lei nº 14.133/2021; art. 5º da IN Seges nº 67/2021
 
 ---
 
-### Q09 · Condições de Participação (Divulgação do Aviso e Abertura)
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Setor de Licitações
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 75, § 3º; IN Seges/ME nº 67/2021, arts. 6º e 7º.
-* **Descrição:** Registro da dispensa eletrônica no sistema oficial, divulgação do aviso de contratação direta no PNCP e conferência das condições de participação dos fornecedores.
+## B · Seleção do fornecedor
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+**09 · Quantas horas totais de trabalho são efetivamente gastas na análise das condições de participação dos licitantes, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 14 e art. 7º da Lei nº 14.133/2021
 
 ---
 
-### Q10 · Propostas de Preços (Fase de Lances, Negociação e Julgamento)
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Setor de Licitações
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, VI e VII; IN Seges/ME nº 67/2021, arts. 11 a 16.
-* **Descrição:** Acompanhamento do envio de lances na dispensa eletrônica, negociação de condições mais vantajosas, verificação da conformidade da proposta e justificativa do preço e da escolha do contratado.
+**10 · Quantas horas totais de trabalho são efetivamente gastas na análise das propostas de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72 e art. 7º da Lei nº 14.133/2021
 
 ---
 
-### Q11 · Documentos de Habilitação
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Setor de Licitações
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, V; IN Seges/ME nº 67/2021, arts. 17 a 20.
-* **Descrição:** Consulta ao SICAF e aos cadastros impeditivos, análise da documentação de habilitação jurídica, fiscal, social, trabalhista e qualificação exigida do fornecedor selecionado.
+**11 · Quantas horas totais de trabalho são efetivamente gastas na análise dos documentos de habilitação, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Art. 72, V e art. 7º da Lei nº 14.133/2021; IN Seges nº 67/2021, art. 5º, V
 
 ---
 
-### Q12 · Autorização da Autoridade Competente
-* **Bloco:** OBR (Núcleo de referência — mínimo estrito)
-* **Perfil de referência:** Autoridade Competente *(responder apenas pela própria autoridade)*
-* **Fundamentação legal:** Lei nº 14.133/2021, art. 72, VIII e parágrafo único.
-* **Descrição:** Exame final da instrução processual, ato de autorização da contratação direta pela autoridade competente e encaminhamento para divulgação no PNCP.
+**12 · Quantas horas totais de trabalho são efetivamente gastas na autorização da autoridade competente, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
 
-| Tempo dedicado por você (horas) | Justificativa / evidência verificável |
+| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
 | :---: | :--- |
-| _______ h | |
+| `<<xx>>` horas | <br> |
+
+*Fundamentação:* Inciso VIII do art. 72 da Lei nº 14.133/2021; art. 5º, VIII da IN Seges nº 67/2021
+
+---
+
+## Comentários adicionais
+
+Registre aqui informações, comentários e críticas sobre o processo de dispensa de licitação em razão do valor, da formalização da demanda até a autorização da contratação.
+
+| Local e data | Respondente · nome e assinatura |
+| :--- | :--- |
+| <br> | <br> |
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
