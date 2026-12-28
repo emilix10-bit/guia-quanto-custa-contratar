@@ -9,174 +9,29 @@
  </button>
 </div>
 
-# Anexo V. Questionário da dispensa de licitação em razão do valor
-
-Este instrumento quantifica, de forma padronizada e baseada em evidências, o consumo de horas de trabalho nas atividades essenciais do processo de dispensa de licitação em razão do valor. O rito é mais homogêneo que o do pregão e, por isso, pede um único tempo total por atividade, sem cenários de complexidade.
-
-## Como responder
-
-Informe somente as horas de trabalho que você pessoalmente dedicou à atividade, e não o esforço da equipe. Para chegar ao número, estime as horas efetivamente trabalhadas por você, por dia, na atividade e multiplique pelo número de dias úteis em que atuou nela.
-
-Desconsidere períodos de espera, tramitação administrativa, análise por outras unidades, paralisações ou qualquer tempo em que não tenha havido trabalho ativo na atividade informada.
-
-Se você não participa de alguma atividade, deixe os campos em branco: não preencha zero, porque o valor zero é tratado como ausência de resposta. As respostas serão utilizadas apenas de forma agregada, por etapa e perfil, sem identificação individual.
-
-## Identificação do respondente
-
-| Campo | Preenchimento |
-| :--- | :--- |
-| **Unidade organizacional** | Nome completo da unidade avaliada |
-| **Nome do servidor** | Nome completo do respondente |
-| **Cargo ou função** | Cargo ou função ocupada |
-| **Perfil neste questionário** | Área Requisitante · Equipe de Planejamento da Contratação · Setor de Licitações · Setor de Orçamento e Finanças · Assessoria Jurídica · Autoridade Competente |
-| **Data do preenchimento** | dd/mm/aaaa |
-
-## Quem responde quais questões
-
-| Perfil de atuação | Questões a responder |
-| :--- | :--- |
-| **Área Requisitante** | 01 |
-| **Equipe de Planejamento da Contratação** | 02, 03, 04, 05 e 08 |
-| **Setor de Orçamento e Finanças** | 06 |
-| **Assessoria Jurídica** | 07 |
-| **Setor de Licitações** | 09, 10 e 11 |
-| **Autoridade Competente** | 12 |
-
-Quem acumula perfis preenche um questionário para cada papel, identificando o perfil no cabeçalho. Na questão 12 responde apenas a própria Autoridade Competente, por se tratar de ato singular: não inclua o tempo de quem prepara o despacho.
-
----
-
-## A · Planejamento da contratação
-
-**01 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Documento de Formalização da Demanda (DFD), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, I, da Lei nº 14.133/2021; art. 5º, I, da IN Seges nº 67/2021.
-
----
-
-**02 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Estudo Técnico Preliminar (ETP), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, I e art. 7º da Lei nº 14.133/2021; art. 5º, I da IN Seges nº 67/2021
-
----
-
-**03 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Termo de Referência (TR) ou do Projeto Básico (PB), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, I e art. 7º da Lei nº 14.133/2021; art. 5º, I da IN Seges nº 67/2021
-
----
-
-**04 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Mapa de Riscos do processo, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, I, da Lei nº 14.133/2021; art. 5º, I, da IN Seges nº 67/2021
-
----
-
-**05 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da estimativa de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, II, art. 7º e art. 23 da Lei nº 14.133/2021; art. 5º, II da IN Seges nº 67/2021
-
----
-
-**06 · Quantas horas totais de trabalho são efetivamente gastas na elaboração da previsão de recursos orçamentários, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, IV, da Lei nº 14.133/2021; art. 5º, IV, da IN Seges nº 67/2021
-
----
-
-**07 · Quantas horas totais de trabalho são efetivamente gastas na realização da análise jurídica, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, III, da Lei nº 14.133/2021; art. 5º, III, da IN Seges nº 67/2021
-
----
-
-**08 · Quantas horas totais de trabalho são efetivamente gastas na realização dos ajustes após o parecer jurídico, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72 e art. 7º da Lei nº 14.133/2021; art. 5º da IN Seges nº 67/2021
-
----
-
-## B · Seleção do fornecedor
-
-**09 · Quantas horas totais de trabalho são efetivamente gastas na análise das condições de participação dos licitantes, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 14 e art. 7º da Lei nº 14.133/2021
-
----
-
-**10 · Quantas horas totais de trabalho são efetivamente gastas na análise das propostas de preços, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72 e art. 7º da Lei nº 14.133/2021
-
----
-
-**11 · Quantas horas totais de trabalho são efetivamente gastas na análise dos documentos de habilitação, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Art. 72, V e art. 7º da Lei nº 14.133/2021; IN Seges nº 67/2021, art. 5º, V
-
----
-
-**12 · Quantas horas totais de trabalho são efetivamente gastas na autorização da autoridade competente, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
-
-| Tempo total da atividade | Justificativa da estimativa · em que você baseou o número informado |
-| :---: | :--- |
-| `<<xx>>` horas | <br> |
-
-*Fundamentação:* Inciso VIII do art. 72 da Lei nº 14.133/2021; art. 5º, VIII da IN Seges nº 67/2021
-
----
-
-## Comentários adicionais
-
-Registre aqui informações, comentários e críticas sobre o processo de dispensa de licitação em razão do valor, da formalização da demanda até a autorização da contratação.
-
-| Local e data | Respondente · nome e assinatura |
-| :--- | :--- |
-| <br> | <br> |
+# Anexo VI. Exemplos de atividades do ciclo do plano de contratações anual
+
+O quadro reúne exemplos de atividades do ciclo do plano de contratações anual, com base no Decreto nº 10.947/2022. Os exemplos não esgotam o ciclo. Cabe à equipe da unidade levantar as atividades que de fato executa, conforme o seu fluxo e o seu regulamento, e acrescentar outras, como a análise de compras compartilhadas ou o acompanhamento periódico do calendário.
+
+Duas atividades ficam fora da medição. A elaboração do DFD já entra na primeira etapa do pregão e da dispensa. A publicação do plano no Portal Nacional de Contratações Públicas é automática (art. 14 do Decreto) e não consome horas de trabalho.
+
+| Atividade | Quem executa | Como contar as horas | Decreto nº 10.947/2022 |
+| :--- | :--- | :--- | :--- |
+| P01 · Análise e complementação do DFD | Área técnica | Tempo por DFD × nº de DFDs | Art. 9º |
+| P02 · Agregação dos DFDs com o mesmo objeto | Setor de contratações | Soma das horas dos participantes | Art. 11, inciso I |
+| P03 · Consolidação do plano | Setor de contratações | Soma das horas dos participantes | Art. 11, inciso II |
+| P04 · Elaboração do calendário de contratação | Setor de contratações | Soma das horas dos participantes | Art. 11, inciso III, e §§ 1º e 2º |
+| P05 · Aprovação do plano | Autoridade Competente | Soma das horas dos participantes | Art. 12 |
+| P06 · Divulgação do endereço do plano no sítio institucional | Setor de contratações e assessoria de comunicação | Tempo por divulgação × nº de divulgações | Art. 14, parágrafo único |
+| P07 · Revisão para adequação à proposta orçamentária | Setor de contratações e Autoridade Competente | Soma das horas dos participantes | Art. 15, inciso I |
+| P08 · Revisão para adequação ao orçamento aprovado | Setor de contratações e Autoridade Competente | Soma das horas dos participantes | Art. 15, inciso II |
+| P09 · Verificação de que a demanda consta do plano | Setor de contratações | Tempo por demanda × nº de demandas | Art. 17 |
+| P10 · Alteração do plano no ano de execução | Setor de contratações e Autoridade Competente | Tempo por alteração × nº de alterações | Art. 16 |
+| P11 · Relatórios de riscos de não efetivação | Setor de contratações | Tempo por relatório × nº de relatórios | Art. 19, caput e § 1º |
+| P12 · Medidas de correção | Autoridade Competente | Soma das horas dos participantes | Art. 19, § 2º |
+| P13 · Justificativa das contratações planejadas e não realizadas | Setor de contratações, com a Área Requisitante | Tempo por contratação × nº de contratações não realizadas | Art. 19, § 3º |
+
+A forma de contar as horas segue o item 3.10. A soma vale para as atividades feitas uma vez no ciclo. A multiplicação vale para as que se repetem, com a mediana do tempo de uma ocorrência e o número de ocorrências do ano.
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
