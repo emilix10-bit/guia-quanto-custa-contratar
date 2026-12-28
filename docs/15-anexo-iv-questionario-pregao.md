@@ -60,15 +60,34 @@ As descrições abaixo são exemplificativas e servem para situar a sua resposta
 
 ## A · Planejamento da contratação
 
-**01 · Quantas horas totais de trabalho são efetivamente gastas na elaboração do Documento de Formalização da Demanda (DFD), considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?**
+<p><strong>01 ·</strong> Quantas horas totais de trabalho são efetivamente gastas na <strong>elaboração do Documento de Formalização da Demanda (DFD)</strong>, considerando exclusivamente o tempo efetivamente trabalhado por você nessa atividade?</p>
 
-| Baixa complexidade | Média complexidade | Alta complexidade |
-| :---: | :---: | :---: |
-| `<<xx>>` horas | `<<xx>>` horas | `<<xx>>` horas |
-| **Justificativa da estimativa · em que você baseou o número informado** | | |
-| <br> | | |
+<table style="width: 100%; border-collapse: collapse; margin: 10px 0 6px 0; table-layout: fixed;">
+  <thead>
+    <tr>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Baixa complexidade</th>
+      <th style="width: 33.33%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Média complexidade</th>
+      <th style="width: 33.34%; border: 1px solid #cbd5e1; background-color: #f8fafc; padding: 10px; text-align: center; font-size: 13px; color: #164e87; text-transform: uppercase;">Alta complexidade</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+      <td style="border: 1px solid #cbd5e1; padding: 10px; text-align: center;"><code>&lt;&lt;xx&gt;&gt;</code> horas</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; background-color: #f1f5f9; padding: 8px 12px; font-size: 12.5px; font-weight: bold; color: #164e87; text-transform: uppercase;">
+        Justificativa da estimativa · em que você baseou o número informado
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid #cbd5e1; height: 70px; padding: 8px 12px;">&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
 
-*Fundamentação:* Art. 12, inciso VII, da Lei nº 14.133/2021; Art. 8º do Decreto nº 10.947/2022; Inciso I do art. 10 da IN SGD nº 94/2022 (Contratação de TIC); Art. 21, inciso I, da IN SEGES nº 05/2017
+<p style="font-size: 13px; font-style: italic; margin-top: 4px;">Fundamentação: Art. 12, inciso VII, da Lei nº 14.133/2021; Art. 8º do Decreto nº 10.947/2022; Inciso I do art. 10 da IN SGD nº 94/2022 (Contratação de TIC); Art. 21, inciso I, da IN SEGES nº 05/2017</p>
 
 ---
 
