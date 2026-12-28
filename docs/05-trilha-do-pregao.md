@@ -55,11 +55,14 @@
   </div>
 </div>
 
-Abra o arquivo “2. Planilha de Custo - Pregão.xlsx”. A aba Instruções resume a ordem de preenchimento e a legenda de cores: células amarelas recebem os seus dados; células brancas com borda contêm fórmulas e não devem ser editadas. Ao longo dos passos usaremos o Instituto Alfa, órgão fictício com 1.500 servidores, que já vem preenchido como exemplo.
+Abra o arquivo [“2. Planilha de Custo - Pregão.xlsx”](planilhas/2-planilha-de-custo-pregao-final.xlsx). A aba Instruções resume a ordem de preenchimento e a legenda de cores: células amarelas recebem os seus dados; células brancas com borda contêm fórmulas e não devem ser editadas. Ao longo dos passos usaremos o Instituto Alfa, órgão fictício com 1.500 servidores, que já vem preenchido como exemplo.
+
+!!! tip "Planilha de apoio"
+    **Dica:** [Baixar a Planilha de Custo — Pregão Eletrônico (.xlsx)](planilhas/2-planilha-de-custo-pregao-final.xlsx)
 
 ## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">1</span> Passo 1 · Aba Inputs
 
-Preencha as células amarelas: o ano de referência, o nome da sua unidade, a taxa efetiva de contribuição patronal da sua folha e a taxa da carreira da assessoria jurídica, se for externa, como a AGU. Em seguida, informe os três pesos de complexidade do seu portfólio de processos. Confira a soma antes de seguir: a planilha não verifica esse campo e, se os três pesos não fecharem em 100%, todo o custo ponderado sai errado sem qualquer aviso na aba Resultado.
+Preencha as células amarelas: o ano de referência, o nome da sua unidade, a taxa efetiva de contribuição patronal da sua folha e a taxa da carreira da assessoria jurídica, se for externa, como a AGU. Em seguida, informe os três pesos de complexidade do seu portfólio de processos. Confira a soma antes de seguir: a [planilha](planilhas/2-planilha-de-custo-pregao-final.xlsx) não verifica esse campo e, se os três pesos não fecharem em 100%, todo o custo ponderado sai errado sem qualquer aviso na aba Resultado.
 
 Os campos de jornada, dias úteis e fator de eficiência vêm preenchidos com os parâmetros federais e já calculam a capacidade prática de 87.696 minutos. Podem ser ajustados à realidade da sua unidade, nas condições das perguntas 3 e 11, lembrando que a comparação com a referência federal só vale na configuração padrão. Comece pelo campo 2: substituir Instituto Alfa (EXEMPLO) pelo nome da sua unidade é o que desliga os avisos de dado ilustrativo e ativa a leitura oficial na aba Resultado.
 
@@ -72,7 +75,7 @@ Peça ao setor de orçamento a execução liquidada do GND 3 do exercício e cla
 
 Informe também o total de servidores da unidade, contando todos os CPFs com remuneração no ano, qualquer que seja o vínculo: ativos permanentes, ocupantes de cargo em comissão, requisitados, servidores em exercício descentralizado e inclusive os cedidos a outros órgãos, que permanecem na folha de origem.
 
-Incluir os cedidos amplia o denominador, reduz o custo indireto por hora e é, portanto, conservador, além de dispensar o mapeamento individual de lotação física. A planilha soma os quatro grupos, calcula a capacidade total e entrega o overhead por minuto.
+Incluir os cedidos amplia o denominador, reduz o custo indireto por hora e é, portanto, conservador, além de dispensar o mapeamento individual de lotação física. A [planilha](planilhas/2-planilha-de-custo-pregao-final.xlsx) soma os quatro grupos, calcula a capacidade total e entrega o overhead por minuto.
 
 !!! warning "Atenção · o que fica de fora"
     As exclusões taxativas são: diárias e passagens, bolsas e auxílio a pesquisadores, alimentação, festividades, gratificação por encargo de curso ou concurso, taxas, comissões e corretagens, material hospitalar e farmacológico, assinaturas, ajuda de custo, indenizações e restituições e contribuições previdenciárias de terceiros. São despesas episódicas, indenizatórias ou de atividade-fim, que não sustentam a estrutura administrativa permanente por hora de capacidade.
@@ -92,7 +95,7 @@ Quatro regras de apuração da folha decidem a qualidade dessas medianas e são 
 
 Para a Autoridade Competente, use o valor individual do ocupante do cargo na coluna de remuneração, porque o cargo é unipessoal; na coluna de servidores, porém, informe quantos ocupantes exercem a competência, inclusive por delegação, porque essa coluna mede capacidade e não remuneração. Para a Assessoria Jurídica externa, lance a remuneração daquela carreira.
 
-A planilha aplica automaticamente a taxa patronal específica informada no campo 5 dos Inputs. O overhead, porém, é único: o kit adota um só pool de custos indiretos para todos os perfis, inclusive o jurídico, simplificação validada empiricamente no levantamento federal, com divergência de 0,62% no órgão testado.
+A [planilha](planilhas/2-planilha-de-custo-pregao-final.xlsx) aplica automaticamente a taxa patronal específica informada no campo 5 dos Inputs. O overhead, porém, é único: o kit adota um só pool de custos indiretos para todos os perfis, inclusive o jurídico, simplificação validada empiricamente no levantamento federal, com divergência de 0,62% no órgão testado.
 
 A coluna de servidores merece atenção. Ela não entra no cálculo do CCR, que trabalha com medianas, mas é a base de comparação do teste de coerência em servidores-ano do item 7.1. Preencha-a com o efetivo que de fato executa as atividades daquele perfil. Quando dois perfis são exercidos pelas mesmas pessoas, como ocorre entre a Equipe de Planejamento consolidada e os seus três subperfis, informe o efetivo em uma única das linhas, sob pena de contar o mesmo servidor duas vezes.
 
