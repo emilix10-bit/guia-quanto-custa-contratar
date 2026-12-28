@@ -11,28 +11,23 @@
 
 # Referências
 
-## Referências bibliográficas e estudos técnicos
+CONTROLADORIA-GERAL DA UNIÃO. Relatório de Consultoria nº 2028007: Custo do Processo do Pregão e da Dispensa de Licitação em Razão do Valor. Brasília, 14 set. 2026. Apêndice A (arquitetura do modelo e parâmetros gerais), Apêndice B (custos indiretos), Apêndice C (custo da capacidade do recurso), Apêndice D (coleta e tratamento dos tempos) e Apêndices E e F (instrumentos de coleta).
 
-* **BRASIL. Controladoria-Geral da União (CGU).** *Relatório de Avaliação: Custos Administrativos dos Processos de Contratação Pública no Poder Executivo Federal (Lei nº 14.133/2021)*. Brasília: Secretaria Federal de Controle Interno (SFC/CGU), 2025.
-* **FIA/USP — Fundação Instituto de Administração.** *Estudo de Custos dos Processos de Compras Públicas no Governo Federal*. São Paulo: FIA/USP; Brasília: Ministério do Planejamento, Orçamento e Gestão (MP), 2007.
-* **KAPLAN, Robert S.; ANDERSON, Steven R.** *Time-Driven Activity-Based Costing: A Simpler and More Powerful Path to Higher Profits*. Boston: Harvard Business School Press, 2007.
+BRASIL. Lei nº 14.133, de 1º de abril de 2021. Lei de Licitações e Contratos Administrativos.
 
----
+BRASIL. Decreto nº 10.947, de 25 de janeiro de 2022. Regulamenta o inciso VII do caput do art. 12 da Lei nº 14.133/2021, para dispor sobre o plano de contratações anual e instituir o Sistema de Planejamento e Gerenciamento de Contratações.
 
-## Referências normativas
+BRASIL. Instrução Normativa Seges/MGI nº 58, de 8 de agosto de 2022. Dispõe sobre a elaboração do Estudo Técnico Preliminar.
 
-* **BRASIL. Lei Complementar nº 101, de 4 de maio de 2000.** Estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências. *Diário Oficial da União*, Brasília, DF, 5 maio 2000.
-* **BRASIL. Lei nº 8.666, de 21 de junho de 1993.** Regulamenta o art. 37, inciso XXI, da Constituição Federal, institui normas para licitações e contratos da Administração Pública e dá outras providências. *Diário Oficial da União*, Brasília, DF, 22 jun. 1993.
-* **BRASIL. Lei nº 14.133, de 1º de abril de 2021.** Lei de Licitações e Contratos Administrativos. *Diário Oficial da União*, Brasília, DF, 1º abr. 2021.
-* **BRASIL. Decreto nº 10.947, de 25 de janeiro de 2022.** Regulamenta o inciso VII do caput do art. 12 da Lei nº 14.133, de 1º de abril de 2021, para dispor sobre o plano de contratações anual e instituir o Sistema de Planejamento e Gerenciamento de Contratações no âmbito da administração pública federal direta, autárquica e fundacional. *Diário Oficial da União*, Brasília, DF, 26 jan. 2022.
-* **BRASIL. Decreto nº 11.072, de 17 de maio de 2022.** Dispõe sobre o Programa de Gestão e Desempenho — PGD da administração pública federal direta, autárquica e fundacional. *Diário Oficial da União*, Brasília, DF, 18 maio 2022.
-* **BRASIL. Decreto nº 11.462, de 31 de março de 2023.** Regulamenta os arts. 82 a 86 da Lei nº 14.133, de 1º de abril de 2021, para dispor sobre o sistema de registro de preços para a contratação de bens e serviços, inclusive obras e serviços de engenharia, no âmbito da Administração Pública federal direta, autárquica e fundacional. *Diário Oficial da União*, Brasília, DF, 31 mar. 2023.
-* **BRASIL. Advocacia-Geral da União (AGU). Orientação Normativa nº 69, de 13 de setembro de 2021.** Dispensa a manifestação jurídica nas contratações diretas de pequeno valor com fundamento no art. 75, incisos I ou II, e § 3º da Lei nº 14.133, de 1º de abril de 2021, salvo se houver celebração de contrato administrativo não padronizado pelo órgão de assessoramento jurídico ou dúvida suscitada pelo administrador quanto à legalidade da dispensa. *Diário Oficial da União*, Brasília, DF, 15 set. 2021.
-* **BRASIL. Ministério da Economia. Secretaria de Gestão. Instrução Normativa Seges/ME nº 65, de 7 de julho de 2021.** Dispõe sobre o procedimento administrativo para a realização de pesquisa de preços para aquisição de bens e contratação de serviços em geral, no âmbito da administração pública federal direta, autárquica e fundacional. *Diário Oficial da União*, Brasília, DF, 8 jul. 2021.
-* **BRASIL. Ministério da Economia. Secretaria de Gestão. Instrução Normativa Seges/ME nº 67, de 8 de julho de 2021.** Dispõe sobre a dispensa de licitação, na forma eletrônica, de que trata a Lei nº 14.133, de 1º de abril de 2021, e institui o Sistema de Dispensa Eletrônica, no âmbito da Administração Pública federal direta, autárquica e fundacional. *Diário Oficial da União*, Brasília, DF, 9 jul. 2021.
-* **BRASIL. Ministério da Economia. Secretaria de Gestão. Instrução Normativa Seges/ME nº 58, de 8 de agosto de 2022.** Dispõe sobre a elaboração dos Estudos Técnicos Preliminares — ETP, para a aquisição de bens e a contratação de serviços e obras, no âmbito da administração pública federal direta, autárquica e fundacional, e sobre o Sistema ETP digital. *Diário Oficial da União*, Brasília, DF, 9 ago. 2022.
-* **BRASIL. Ministério da Economia. Secretaria de Gestão. Instrução Normativa Seges/ME nº 81, de 25 de novembro de 2022.** Dispõe sobre a elaboração do Termo de Referência — TR, para a aquisição de bens e a contratação de serviços, no âmbito da administração pública federal direta, autárquica e fundacional, e sobre o Sistema TR digital. *Diário Oficial da União*, Brasília, DF, 28 nov. 2022.
-* **BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. Instrução Normativa Conjunta Seges-SGPRT/MGI nº 24, de 28 de julho de 2023.** Estabelece orientações a serem observadas pelos órgãos e entidades integrantes do Sistema de Pessoal Civil da Administração Federal — Sipec e do Sistema de Organização e Inovação Institucional do Governo Federal — Siorg, relativas à implementação e execução do Programa de Gestão e Desempenho — PGD. *Diário Oficial da União*, Brasília, DF, 31 jul. 2023.
+ADVOCACIA-GERAL DA UNIÃO. Orientação Normativa nº 69, de 13 de setembro de 2021. Manifestação jurídica nas contratações diretas de pequeno valor.
+
+KAPLAN, Robert S.; ANDERSON, Steven R. Time-Driven Activity-Based Costing. Harvard Business Review, v. 82, n. 11, p. 131-138, nov. 2004.
+
+KAPLAN, Robert S.; ANDERSON, Steven R. Time-Driven Activity-Based Costing: a simpler and more powerful path to higher profits. Boston: Harvard Business School Press, 2007.
+
+BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos; Universidade de Brasília. Metodologia de Dimensionamento da Força de Trabalho, versão 1. Brasília, 2023. Índice de Tempo Produtivo de 0,70.
+
+FUNDAÇÃO INSTITUTO DE ADMINISTRAÇÃO. Relatório Técnico nº 12: levantamento de custos do processo licitatório. São Paulo, 2007. Valores atualizados pelo IPCA até junho de 2026 e utilizados como triangulação no relatório de origem.
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
