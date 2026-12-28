@@ -19,7 +19,7 @@ O método empregado é o custeio baseado em atividades e tempo, conhecido pela s
 
 O texto percorre o caminho completo em passos numerados. Cada passo indica o dado a coletar, a fonte de onde extraí-lo, o cálculo a executar e o resultado esperado. Ao final da replicação, a unidade terá o custo do processo em três cenários de complexidade, saberá quais etapas concentram o maior consumo de recursos e poderá comparar o custo administrativo com o valor efetivamente contratado.
 
-Duas planilhas acompanham este documento. Os kits de replicação [“2. Planilha de Custo - Pregão.xlsx”](2-planilha-de-custo-pregao-final.xlsx) e [“3. Planilha de Custo - Dispensa.xlsx”](planilhas/3-planilha-de-custo-dispensa-final.xlsx) trazem todas as fórmulas montadas e dados de exemplo que devem ser substituídos pelos dados da própria unidade. Os dois instrumentos de coleta constam dos Anexos IV e V, prontos para impressão e envio.
+Duas planilhas acompanham este documento. Os kits de replicação [“2. Planilha de Custo - Pregão.xlsx”](planilhas/2-planilha-de-custo-pregao-final.xlsx) e [“3. Planilha de Custo - Dispensa.xlsx”](planilhas/3-planilha-de-custo-dispensa-final.xlsx) trazem todas as fórmulas montadas e dados de exemplo que devem ser substituídos pelos dados da própria unidade. Os dois instrumentos de coleta constam dos Anexos IV e V, prontos para impressão e envio.
 
 <br>
 <div style="text-align: right; margin: 10px 0;">
