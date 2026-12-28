@@ -55,10 +55,10 @@
   </div>
 </div>
 
-Abra o arquivo [“2. Planilha de Custo - Pregão.xlsx”](planilhas/2-planilha-de-custo-pregao-final.xlsx). A aba Instruções resume a ordem de preenchimento e a legenda de cores: células amarelas recebem os seus dados; células brancas com borda contêm fórmulas e não devem ser editadas. Ao longo dos passos usaremos o Instituto Alfa, órgão fictício com 1.500 servidores, que já vem preenchido como exemplo.
-
 !!! tip "Planilha de apoio"
     **Dica:** [Baixar a Planilha de Custo — Pregão Eletrônico (.xlsx)](planilhas/2-planilha-de-custo-pregao-final.xlsx)
+
+Abra o arquivo [“2. Planilha de Custo - Pregão.xlsx”](planilhas/2-planilha-de-custo-pregao-final.xlsx). A aba Instruções resume a ordem de preenchimento e a legenda de cores: células amarelas recebem os seus dados; células brancas com borda contêm fórmulas e não devem ser editadas. Ao longo dos passos usaremos o Instituto Alfa, órgão fictício com 1.500 servidores, que já vem preenchido como exemplo.
 
 ## <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background-color: #164e87; color: #ffffff; font-size: 15px; font-weight: bold; vertical-align: middle; margin-right: 6px;">1</span> Passo 1 · Aba Inputs
 
