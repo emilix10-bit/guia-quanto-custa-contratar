@@ -255,9 +255,11 @@ Pegue tudo o que um servidor custa por ano: remuneração bruta, encargos patron
     </div>
   </div>
 
-  <div style="text-align: center; font-size: 13.5px; font-weight: bold; color: #164e87; margin: 8px 0 12px 0;">
-    ↓ &nbsp;(&divide; 87.696 min · capacidade prática (MGI 70%))
-  </div>
+<div style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; margin: 10px 0;">
+  <div></div>
+  <div style="color: #0b4f8a; font-weight: bold; font-size: 18px; line-height: 1; text-align: center;">↓</div>
+  <div style="color: #0b4f8a; font-size: 13px; font-weight: 600; text-align: left;">(÷ 87.696 min · capacidade prática (MGI 70%))</div>
+</div>
 
   <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-bottom: 12px;">
     <div style="background-color: #eff6ff; border: 1px solid #93c5fd; border-top: 4px solid #164e87; border-radius: 8px; padding: 12px 18px; text-align: center; min-width: 175px;">
