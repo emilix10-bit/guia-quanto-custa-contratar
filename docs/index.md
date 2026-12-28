@@ -9,7 +9,7 @@
  </button>
 </div>
 
-<p style="font-weight: bold; color: #0056b3; margin-top: -5px; margin-bottom: 20px;">SECRETARIA DE GESTÃO E INOVAÇÃO/MGI • CONTROLADORIA-GERAL DA UNIÃO (1ª EDIÇÃO • MINUTA • BRASÍLIA, SETEMBRO DE 2026)</p>
+<p style="font-weight: bold; color: #0056b3; margin-top: -5px; margin-bottom: 20px;">SECRETARIA DE GESTÃO E INOVAÇÃO/MGI • CONTROLADORIA-GERAL DA UNIÃO (1ª EDIÇÃO • BRASÍLIA, SETEMBRO DE 2026)</p>
 
 # QUANTO CUSTA CONTRATAR?
 
